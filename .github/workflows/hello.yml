@@ -13,16 +13,10 @@ jobs:
         run: |
           echo "Hello World!"
 
-  date_job:
-    runs-on: ubuntu-latest
-    steps:
       - name: Run date
         run: |
           date
 
-  ls_job:
-    runs-on: ubuntu-latest
-    steps:
       - name: Run ls -l
         run: |
           ls -l
